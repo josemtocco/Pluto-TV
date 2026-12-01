@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated: 2026-11-30 18:10:25 UTC
+# Generated: 2026-12-01 13:56:02 UTC
 # Source: https://pluto.tv/br/watch/live-tv/
 
 #EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-name="Pluto TV Cine Sucessos" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" tvg-chno="18" group-title="Pluto TV | Filmes",Pluto TV Cine Sucessos
@@ -130,6 +130,9 @@ https://pluto-br.bepigaucho.workers.dev/67f9602ee173fa5664fafae8.m3u8
 
 #EXTINF:-1 tvg-id="655e5bc94261ca000810cb17" tvg-name="Pluto TV Séries Comédia" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png" tvg-chno="150" group-title="Pluto TV | Séries",Pluto TV Séries Comédia
 https://pluto-br.bepigaucho.workers.dev/655e5bc94261ca000810cb17.m3u8
+
+#EXTINF:-1 tvg-id="6adb6eaf42f9ce5973b8945f" tvg-name="Todo Mundo Odeia o Chris" tvg-logo="https://images.pluto.tv/channels/6adb6eaf42f9ce5973b8945f/colorLogoPNG_1793742356421.png" tvg-chno="151" group-title="Pluto TV | Séries",Todo Mundo Odeia o Chris
+https://pluto-br.bepigaucho.workers.dev/6adb6eaf42f9ce5973b8945f.m3u8
 
 #EXTINF:-1 tvg-id="6a5520691a435d3dfcda8340" tvg-name="O Rei do Bairro" tvg-logo="https://images.pluto.tv/channels/6a5520691a435d3dfcda8340/colorLogoPNG_1785340570646.png" tvg-chno="152" group-title="Pluto TV | Séries",O Rei do Bairro
 https://pluto-br.bepigaucho.workers.dev/6a5520691a435d3dfcda8340.m3u8
@@ -494,13 +497,13 @@ https://pluto-br.bepigaucho.workers.dev/66b26681d2d50d00083abe8b.m3u8
 #EXTINF:-1 tvg-id="624b1c8d4321e200073ee421" tvg-name="One Piece" tvg-logo="https://images.pluto.tv/channels/624b1c8d4321e200073ee421/colorLogoPNG.png" tvg-chno="1284" group-title="Pluto TV | Anime",One Piece
 https://pluto-br.bepigaucho.workers.dev/624b1c8d4321e200073ee421.m3u8
 
-#EXTINF:-1 tvg-id="5f12141b146d760007934ea7" tvg-name="Pluto TV Junior" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" tvg-chno="1420" group-title="Pluto TV | Infantil",Pluto TV Junior
+#EXTINF:-1 tvg-id="5f12141b146d760007934ea7" tvg-name="Pluto TV Junior" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG_1796090914654.png" tvg-chno="1420" group-title="Pluto TV | Infantil",Pluto TV Junior
 https://pluto-br.bepigaucho.workers.dev/5f12141b146d760007934ea7.m3u8
 
 #EXTINF:-1 tvg-id="5f1214a637c6fd00079c652f" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG_1795806408950.png" tvg-chno="1421" group-title="Pluto TV | Infantil",Pluto TV Kids
 https://pluto-br.bepigaucho.workers.dev/5f1214a637c6fd00079c652f.m3u8
 
-#EXTINF:-1 tvg-id="66c8cae7fed35b0008580ec0" tvg-name="Pluto TV Kids Club" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" tvg-chno="1422" group-title="Pluto TV | Infantil",Pluto TV Kids Club
+#EXTINF:-1 tvg-id="66c8cae7fed35b0008580ec0" tvg-name="Pluto TV Kids Club" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG_1796073791086.png" tvg-chno="1422" group-title="Pluto TV | Infantil",Pluto TV Kids Club
 https://pluto-br.bepigaucho.workers.dev/66c8cae7fed35b0008580ec0.m3u8
 
 #EXTINF:-1 tvg-id="5f997e44949bc70007a6941e" tvg-name="Turma da Mônica" tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png" tvg-chno="1430" group-title="Pluto TV | Infantil",Turma da Mônica
