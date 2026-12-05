@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated: 2026-12-04 12:39:50 UTC
+# Generated: 2026-12-05 00:33:13 UTC
 # Source: https://pluto.tv/br/watch/live-tv/
 
 #EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-name="Pluto TV Cine Sucessos" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" tvg-chno="18" group-title="Pluto TV | Filmes",Pluto TV Cine Sucessos
@@ -131,7 +131,7 @@ https://pluto-br.bepigaucho.workers.dev/67f9602ee173fa5664fafae8.m3u8
 #EXTINF:-1 tvg-id="655e5bc94261ca000810cb17" tvg-name="Pluto TV Séries Comédia" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png" tvg-chno="150" group-title="Pluto TV | Séries",Pluto TV Séries Comédia
 https://pluto-br.bepigaucho.workers.dev/655e5bc94261ca000810cb17.m3u8
 
-#EXTINF:-1 tvg-id="6adb6eaf42f9ce5973b8945f" tvg-name="Todo Mundo Odeia o Chris" tvg-logo="https://images.pluto.tv/channels/6adb6eaf42f9ce5973b8945f/colorLogoPNG_1793742356421.png" tvg-chno="151" group-title="Pluto TV | Séries",Todo Mundo Odeia o Chris
+#EXTINF:-1 tvg-id="6adb6eaf42f9ce5973b8945f" tvg-name="Todo Mundo Odeia o Chris" tvg-logo="https://images.pluto.tv/channels/6adb6eaf42f9ce5973b8945f/colorLogoPNG_1793742356421.png" tvg-chno="151" group-title="Pluto TV | Geral",Todo Mundo Odeia o Chris
 https://pluto-br.bepigaucho.workers.dev/6adb6eaf42f9ce5973b8945f.m3u8
 
 #EXTINF:-1 tvg-id="6a5520691a435d3dfcda8340" tvg-name="O Rei do Bairro" tvg-logo="https://images.pluto.tv/channels/6a5520691a435d3dfcda8340/colorLogoPNG_1785340570646.png" tvg-chno="152" group-title="Pluto TV | Séries",O Rei do Bairro
